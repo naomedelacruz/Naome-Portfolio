@@ -1,0 +1,16 @@
+.ghl-layout { display:grid; grid-template-columns:1fr 1.05fr; gap:8vw; }
+.pipeline-card { background:#2e1c49; padding:28px; color:#fff; overflow:hidden; }
+.pipeline-title { display:flex; justify-content:space-between; align-items:center; font:500 9px 'DM Mono',monospace; letter-spacing:.09em; color:#d9c8f3; }
+.pipeline-title b { font-weight:500; color:#fff; }
+.pipeline-lanes { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-top:28px; min-width:480px; }
+.pipeline-lanes>div { min-height:215px; padding:10px 7px; background:rgba(255,255,255,.08); border-top:2px solid #b692e7; }
+.pipeline-lanes strong { display:block; font-size:10px; line-height:1.25; letter-spacing:-.02em; }
+.pipeline-lanes i { display:block; background:#fff; color:var(--purple); font:500 9px 'DM Mono',monospace; padding:7px 5px; margin-top:10px; font-style:normal; }
+.pipeline-lanes .booked { background:#8761bd; border-color:#fff; }
+.ghl-copy article { display:grid; grid-template-columns:42px 1fr; gap:12px; padding:0 0 18px; margin-bottom:18px; border-bottom:1px solid var(--line); }
+.ghl-copy article>span { font:500 10px 'DM Mono',monospace; color:var(--violet); }
+.ghl-copy h3 { font-size:18px; line-height:1.2; margin:0; letter-spacing:-.04em; }
+.ghl-copy p { font-size:13px; color:var(--muted); margin:7px 0 0; }
+.ghl-copy code { font:11px 'DM Mono',monospace; color:var(--purple); }
+.demo-note { font-size:11px!important; color:var(--violet)!important; }
+@media(max-width:760px) { .ghl-layout { grid-template-columns:1fr; gap:32px; } .pipeline-card { padding:20px; overflow-x:auto; } }

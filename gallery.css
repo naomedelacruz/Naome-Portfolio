@@ -1,0 +1,13 @@
+.proof-gallery { background:#fff; }
+.proof-group { display:grid; grid-template-columns:210px 1fr; gap:42px; border-top:1px solid var(--line); padding:32px 0 56px; }
+.proof-label span { font:500 10px 'DM Mono',monospace; color:var(--violet); }
+.proof-label h3 { font-size:20px; letter-spacing:-.045em; margin:8px 0; }
+.proof-label p { color:var(--muted); font-size:13px; margin:0; }
+.proof-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.proof-grid figure { margin:0; border:1px solid var(--line); background:#faf9fc; overflow:hidden; }
+.proof-grid figure.wide { grid-column:span 2; }
+.proof-grid img { display:block; width:100%; aspect-ratio:16/8; object-fit:cover; object-position:top; transition:transform .45s ease; }
+.proof-grid figure:not(.wide) img { aspect-ratio:16/10; }
+.proof-grid figure:hover img { transform:scale(1.02); }
+.proof-grid figcaption { padding:10px 12px; color:var(--muted); font:500 10px 'DM Mono',monospace; letter-spacing:.04em; text-transform:uppercase; }
+@media(max-width:760px) { .proof-group { grid-template-columns:1fr; gap:20px; padding:25px 0 40px; } .proof-grid { grid-template-columns:1fr; } .proof-grid figure.wide { grid-column:auto; } .proof-grid img,.proof-grid figure:not(.wide) img { aspect-ratio:16/10; } }
